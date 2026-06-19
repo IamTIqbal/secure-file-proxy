@@ -1,0 +1,37 @@
+{
+  "name": "secure-file-proxy",
+  "version": "1.0.0",
+  "description": "A lightweight encrypted file proxy storage system — encrypts files before uploading to cloud storage and provides secure API-based access.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "file-proxy",
+    "encryption",
+    "aes-256",
+    "s3",
+    "google-drive",
+    "secure-storage",
+    "file-upload"
+  ],
+  "author": "Tamim Iqbal",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.620.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.12.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
